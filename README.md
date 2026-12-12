@@ -1,22 +1,16 @@
 # Alluri ONE
 
-**Alluri ONE** is a responsive, real-world-style digital governance roadmap platform for Alluri Sitarama Raju District.
+Alluri ONE is an independent, searchable directory of government services for Alluri Sitarama Raju District, Andhra Pradesh and India. It links residents to official district, state and national portals for applications, records, welfare, jobs, agriculture, health, identity, transport, complaints and department information.
 
-## Features
-
-- 36-week, nine-phase project roadmap
-- Responsive desktop and mobile interface
-- Interactive roadmap cards
-- Project overview, technology stack and impact metrics
-- Animated success counters
-- Accessible introduction modal
+The directory does not collect applications, payments, Aadhaar numbers or documents. Residents complete transactions on the official destination website. District department links are sourced from the official Alluri Sitarama Raju District portal. The project roadmap is illustrative and is not an approved government schedule.
 
 ## Run locally
 
-```bash
-python3 -m http.server 4173
+Install Node.js 20 or newer, then run:
+
+```sh
+npm install
+npm run dev
 ```
 
-Open `http://localhost:4173`.
-
-No build step or third-party JavaScript package is required.
+Vite prints the local URL. Create an optimized production build with `npm run build`.
